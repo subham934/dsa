@@ -385,10 +385,132 @@
 //   x--;
 // }
 
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let num = +prompt("Enter a Number: ");
+
+// let count=0;
+
+// for(let i = 1; i <= num; i++){
+//   if(num % i === 0){
+//     count++;
+//   }
+// }
+
+// if(count === 2){
+//   console.log("It's a Prime Number");
+// } else {
+//   console.log("It's not a Prime Number");
+// }
+
+// ====================================
+
+// lets shorten the previous code
+
+// let prompt = require("prompt-sync")();
+// let num = +prompt("Enter a Number: ");
+
+// let count = 0;
+
+// if (num <= 1) {
+//   console.log("It's not a Prime Number");
+// } else {
+//   for (let i = 2; i <= num / 2; i++) {
+//     if (num % i === 0) {
+//       count++;
+//     }
+//   }
+//   if (count === 0) {
+//     console.log("It's a Prime Number");
+//   } else {
+//     console.log("It's not a Prime Number");
+//   }
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let num = Number(prompt("Enter a Number: "));
+// let count = 0;
+
+// if(num <= 1){
+//   console.log("It's not a Prime Number");
+
+// }else{
+//   for(let i = 2; i <= Math.sqrt(num); i++){
+//     if(num % i == 0)
+//       count++;
+//   }
+
+//   if(count === 0){
+//     console.log("It's a Prime Number");
+//   } else {
+//     console.log("It's not a Prime Number");
+//   }
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let num = +prompt("Enter a Number: ");
+
+// if (num === 2) {
+//   console.log("It's a Prime Number");
+//   return;
+// }
+
+// if (num <= 1 || num % 2 === 0) {
+//   console.log("It's not a Prime Number");
+//   return;
+// }
+
+// for (let i = 3; i <= Math.sqrt(num); i += 2) {
+//   if (num % i === 0) {
+//     console.log("It's not a Prime Number");
+//     return;
+//   }
+// }
+
+// console.log("It's a Prime Number");
+
+// ====================================
+
+
+let prompt = require("prompt-sync")();
+let num = +prompt("Enter a Number: ");
+
+if(num <= 1){
+  console.log("It's not a Prime Number");
+  
+}else if(num == 2){
+  console.log("It's a Prime Number");
+}else if (num % 2 == 0){
+  console.log("It's not a Prime Number");
+}else{
+  
+}
 
 
 
 
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
 // ====================================
 // ====================================
 // ====================================
