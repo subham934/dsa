@@ -476,24 +476,588 @@
 
 // ====================================
 
+// let prompt = require("prompt-sync")();
+// let num = +prompt("Enter a Number: ");
 
-let prompt = require("prompt-sync")();
-let num = +prompt("Enter a Number: ");
+// if(num <= 1){
+//   console.log("It's not a Prime Number");
 
-if(num <= 1){
-  console.log("It's not a Prime Number");
+// }else if(num == 2){
+//   console.log("It's a Prime Number");
+// }else if (num % 2 == 0){
+//   console.log("It's not a Prime Number");
+// }else{
+//   let isPrime = true;
+//   for(let i = 3; i <= Math.sqrt(num); i += 2){
+//     if(num % i == 0){
+//       isPrime = false;
+//       break;
+//     }
+//   }
+//   if(isPrime){
+//     console.log("It's a Prime Number");
+//   } else {
+//     console.log("It's not a Prime Number");
+//   }
+// }
+
+// ====================================
+
+// let n = 345;
+// let digits = n.toString().split('');
+// // console.log(digits);
+
+// let sum = 0;
+// let num = digits.map((e)=>{
+//    return Number(e)
+// })
+// // console.log(num)
+
+// num.forEach((e)=>{
+//   let fact = 1;
+//   for(let i = 1; i <= e; i++){
+//     fact *= i;
+//     // console.log(fact)
+//   }
+//   sum += fact;
+// })
+
+// console.log(sum);
+
+// ====================================
+
+// for (let i = 1; i <= 5; i++) {
+//   if (i == 4) {
+//     continue;
+//   }
+//   console.log(i);
+// }
+
+// for (let i = 10; i <= 15; i++) {
+//   if (i == 14) {
+//     break;
+//   }
+//   console.log(i);
+// }
+
+// ====================================
+
+// let i = 1;
+// while(i <= 10){
+//   console.log(i);
+//   i++;
+// }
+// ====================================
+
+// let n = 5982;
+
+// let rev = 0;
+
+// while (n > 0) {
+//   let rem = n % 10;
+//   rev = rev * 10 + rem;
+//   n = Math.floor(n / 10);
+// }
+// console.log(rev);
+
+// ====================================
+
+// let num = 238;
+// let rev = 0;
+
+// while(num >0){
+//   let rem = num % 10;
+//   rev = rev * 10 + rem;
+//   num = Math.floor(num / 10);
+// }
+// console.log(rev);
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let num = parseInt(prompt("Enter a number: "));
+// let rev = 0;
+
+// while(num > 0){
+//   let rem = num % 10;
+//   rev = (rev * 10) + rem;
+//   num = Math.floor(num / 10);
+// }
+// console.log(rev);
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let num = parseInt(prompt("Enter a number: "));
+// let rev = 0;
+
+// while(num > 0){
+//   rev = (rev * 10) + (num % 10);
+//   num = Math.floor(num / 10);
+// }
+
+// console.log(rev);
+
+// ====================================
+
+// function sumOfDigits(n){
+//   let sum = 0;
+//   while(n > 0){
+//     sum += n % 10;
+//     n = Math.floor(n / 10);
+//   }
+//   return sum;
+// }
+// console.log(sumOfDigits(252));
+
+// ====================================
+
+// let num = 238;
+// let rev = 0;
+// while(num > 0){
+//   rev = (rev * 10) + (num % 10);
+//   num = Math.floor(num / 10);
+// }
+// console.log(rev);
+
+// ====================================
+
+// function isAutomorphic(n) {
+//   let square = n * n;
+
+//   while (n > 0) {
+//     if (n % 10 !== square % 10) {
+//       console.log("It's not automorphic");
+//       return;
+//     }
+//     n = Math.floor(n / 10);
+//     square = Math.floor(square / 10);
+//   }
+//   console.log("It's automorphic");
+// }
+
+// isAutomorphic(6);
+
+// ====================================
+
+// let n = 4232523;
+// let count = 0;
+
+// while(n > 0){
+//   count++;
+//   n = Math.floor(n / 10);
+// }
+// console.log(count);
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let num = prompt("Enter a number: ");
+
+// let count = num.length;
+// let temp = num;
+
+// if (count !== 10) {
+//   console.log("Invalid ISBN Number");
+// } else {
+//   let ans = 0;
+//   let weight = 1;
+
+//   while (temp > 0) {
+//     let dig = temp % 10;
+
+//     ans = ans + dig * weight;
+
+//     weight++;
+//     temp = Math.floor(temp / 10);
+//   }
+//   if (ans % 11 === 0) {
+//     console.log("Valid ISBN Number");
+//   } else {
+//     console.log("Invalid ISBN Number");
+//   }
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let num = +prompt("Enter a number: ");
+
+// let copy = num;
+// let count = 0;
+// let sq = num * num;
+// while(num > 0){
+//   count++;
+//   num = Math.floor(num / 10);
+// }
+
+// if(sq % Math.pow(10, count) === copy){
+//   console.log("Automorphic Number");
+// } else {
+//   console.log("Not an Automorphic Number");
+// }
+
+// ====================================
+
+
+// let i = 10;
+// do{
+//   console.log(i);
+//   i++;
+// }while(i <= 9);
+// this code will execute at least once because it's a do-while loop
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let n;
+
+// do{
+//     console.log("Hello World");
+//     n = +prompt("Enter a Number: ");
+
+// }while(n==1);
+
+// ====================================
+
+
+// let prompt = require("prompt-sync")();
+// let computer = Math.floor((Math.random() * 100) + 1);
+
+// let user;
+// let attempts = 0;
+
+// do{
+//   attempts++;
+//   user = +prompt("Enter a number between 1 and 100: ");
+//   if(user > computer){
+//     console.log("Too high! Try again.");
+//   } else if(user < computer){
+//     console.log("Too low! Try again.");
+//   }else if(user === computer){
+//     console.log(`Congratulations! You guessed the number correctly. The number is ${computer} and you guessed it in ${attempts} attempts.`);
+//   }else{
+//     console.log("Invalid input. Please enter a number between 1 and 100.");
+//   }
+// }while(user != computer);
+
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+
+// do{
+//   console.log("Enter 1 for addition: ")
+//   console.log("Enter 2 for subtraction: ")
+//   console.log("Enter 3 for multiplication: ")
+//   console.log("Enter 4 for division: ")
+
+//   n = Number(prompt("Enter your choice: "));
+
+//   switch(n){
+//     case 1:{
+
+//       let a1 = Number(prompt("Enter first number: "));
+//       let b1 = Number(prompt("Enter second number: "));
+//       console.log(`Result: ${a1 + b1}`);
+//       break;
+//     }
+//     case 2:{
+//       let a2 = Number(prompt("Enter first number: "));
+//       let b2 = Number(prompt("Enter second number: "));
+//       console.log(`Result: ${a2 - b2}`);
+//       break;
+//     }
+//     case 3:{
+//       let a3 = Number(prompt("Enter first number: "));
+//       let b3 = Number(prompt("Enter second number: "));
+//       console.log(`Result: ${a3 * b3}`);
+//       break;
+//     }
+//     case 4:{
+//       let a4 = Number(prompt("Enter first number: "));
+//       let b4 = Number(prompt("Enter second number: "));
+//       if(b4 !== 0){
+//         console.log(`Result: ${a4 / b4}`);
+//       } else {
+//         console.log("Division by zero is not allowed.");
+//       }
+//       break;
+//     }
+//     default:{
+//       console.log("Invalid choice");
+//       break;
+//     }
+//   } 
+//  n = +prompt("Enter 10 to recontinue program: ");
+// }while(n == 10);
+
+// ====================================
+
+
+// const prompt = require("prompt-sync")();
+// let n;
+
+// do {
+//   console.log("\nEnter 1 for Italian Food");
+//   console.log("Enter 2 for Japanese Food");
+//   console.log("Enter 3 for Indian Food");
+//   console.log("Enter 4 for American Food");
+
+//   n = +prompt("Enter your favorite cuisine number you wish to eat: ");
+
+//   switch (n) {
+//     // 🇮🇹 ITALIAN
+//     case 1: {
+//       console.log("\nEnter 1 for Pizza Margherita");
+//       console.log("Enter 2 for Pasta Carbonara");
+//       console.log("Enter 3 for Risotto alla Milanese");
+//       console.log("Enter 4 for Lasagna");
+
+//       let a = +prompt("Enter Your Favorite dish Number: ");
+
+//       switch (a) {
+//         case 1:
+//           console.log("Here is your Pizza Margherita 🍕, Enjoy your Meal!!");
+//           break;
+//         case 2:
+//           console.log("Here is your Pasta Carbonara 🍝, Enjoy your Meal!!");
+//           break;
+//         case 3:
+//           console.log(
+//             "Here is your Risotto alla Milanese 🍚, Enjoy your Meal!!",
+//           );
+//           break;
+//         case 4:
+//           console.log("Here is your Lasagna 🧀, Enjoy your Meal!!");
+//           break;
+//         default:
+//           console.log("Invalid Italian dish choice");
+//       }
+//       break;
+//     }
+
+//     // JAPANESE
+//     case 2: {
+//       console.log("\nEnter 1 for Sushi");
+//       console.log("Enter 2 for Ramen");
+//       console.log("Enter 3 for Tempura");
+//       console.log("Enter 4 for Okonomiyaki");
+
+//       let a = +prompt("Enter Your Favorite dish Number: ");
+
+//       switch (a) {
+//         case 1:
+//           console.log("Here is your Sushi 🍣, Enjoy your Meal!!");
+//           break;
+//         case 2:
+//           console.log("Here is your Ramen 🍜, Enjoy your Meal!!");
+//           break;
+//         case 3:
+//           console.log("Here is your Tempura 🍤, Enjoy your Meal!!");
+//           break;
+//         case 4:
+//           console.log("Here is your Okonomiyaki 🥞, Enjoy your Meal!!");
+//           break;
+//         default:
+//           console.log("Invalid Japanese dish choice");
+//       }
+//       break;
+//     }
+
+//     // 🇮🇳 INDIAN
+//     case 3: {
+//       console.log("\nEnter 1 for Butter Chicken");
+//       console.log("Enter 2 for Biryani");
+//       console.log("Enter 3 for Paneer Tikka");
+//       console.log("Enter 4 for Masala Dosa");
+
+//       let a = +prompt("Enter Your Favorite dish Number: ");
+
+//       switch (a) {
+//         case 1:
+//           console.log("Here is your Butter Chicken 🍛, Enjoy your Meal!!");
+//           break;
+//         case 2:
+//           console.log("Here is your Biryani 🍚, Enjoy your Meal!!");
+//           break;
+//         case 3:
+//           console.log("Here is your Paneer Tikka 🧀, Enjoy your Meal!!");
+//           break;
+//         case 4:
+//           console.log("Here is your Masala Dosa 🥞, Enjoy your Meal!!");
+//           break;
+//         default:
+//           console.log("Invalid Indian dish choice");
+//       }
+//       break;
+//     }
+
+//     // 🇺🇸 AMERICAN
+//     case 4: {
+//       console.log("\nEnter 1 for Cheeseburger");
+//       console.log("Enter 2 for Fried Chicken");
+//       console.log("Enter 3 for Mac and Cheese");
+//       console.log("Enter 4 for BBQ Ribs");
+
+//       let a = +prompt("Enter Your Favorite dish Number: ");
+
+//       switch (a) {
+//         case 1:
+//           console.log("Here is your Cheeseburger 🍔, Enjoy your Meal!!");
+//           break;
+//         case 2:
+//           console.log("Here is your Fried Chicken 🍗, Enjoy your Meal!!");
+//           break;
+//         case 3:
+//           console.log("Here is your Mac and Cheese 🧀, Enjoy your Meal!!");
+//           break;
+//         case 4:
+//           console.log("Here is your BBQ Ribs 🍖, Enjoy your Meal!!");
+//           break;
+//         default:
+//           console.log("Invalid American dish choice");
+//       }
+//       break;
+//     }
+
+//     default:
+//       console.log("Invalid cuisine choice");
+//   }
+
+//   n = +prompt("\nEnter 10 to continue ordering, any other number to exit: ");
+// } while (n === 10);
+
+// ====================================
+
+// function is_abundant(nStr){
+//   let sum = 0;
+//   let i = 0;
+//   while(i <= nStr / 2){
+//     if(nStr % i === 0){
+//       sum += i;
+//     }
+//     i++;
+//   }
   
-}else if(num == 2){
-  console.log("It's a Prime Number");
-}else if (num % 2 == 0){
-  console.log("It's not a Prime Number");
-}else{
-  
+//   if(sum > nStr){
+//     console.log("It's an Abundant number");
+//   } else {
+//     console.log("It's not an Abundant number");
+//   }
+// }
+
+// is_abundant(9); // Example usage, you can replace 12 with any number you want to check
+
+// ====================================
+
+// function prime_factors(nStr){
+//   let i = 2;
+//   while(nStr > 1){
+//     if(nStr % i === 0){
+//       console.log(i);
+//       nStr /= i;
+//     } else {
+//       i++;
+//     }
+//   }
+// }
+
+// prime_factors(30); // Example usage, you can replace 12 with any number you want to check
+
+// ====================================
+
+// function prime_factors(nStr){
+//   let i = 2;
+//   while(i*i <= nStr){
+//     while(nStr % i === 0){
+//       console.log(i);
+//         nStr = nStr / i;
+//     }
+//     i++
+//   }
+//   if(nStr > 1){
+//     console.log(nStr);
+//   }
+// }
+// prime_factors(64)
+
+// ====================================
+
+// let nStr = 23153;
+// let count = 0;
+// while (nStr > 0) {
+//   nStr = Math.floor(nStr / 10);
+//   count++;
+// }
+
+// console.log(count);
+
+
+// ====================================
+
+// function primeFactors(nStr){
+//     if(nStr <= 1) {
+//         console.log("No Prime Factors");
+//         return;
+//     }
+
+//     let i = 2;
+//     while(i*i <= nStr){
+//         while(nStr % i === 0){
+//             console.log(i);
+//             nStr = nStr / i;
+//         }
+//         i++;
+//     }
+//     if(nStr > 1){
+//         console.log(nStr);
+//     }
+// }
+
+// primeFactors(48);
+
+
+// ====================================
+//Strong Number
+
+let prompt = require('prompt-sync')();
+let num = parseInt(prompt("Enter a number: "));
+
+let temp = num;
+let sum = 0;
+
+while(num > 0){
+    let digit = num % 10;
+    let fact = 1;
+    for(let i = 1; i <= digit; i++){
+        fact *= i;
+    }
+    sum += fact;
+    num = Math.floor(num / 10);
+}
+
+if(sum === temp){
+    console.log("It's a Strong number");
+} else {
+    console.log("It's not a Strong number");
 }
 
 
-
-
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
+// ====================================
 // ====================================
 // ====================================
 // ====================================
