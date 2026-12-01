@@ -699,7 +699,6 @@
 
 // ====================================
 
-
 // let i = 10;
 // do{
 //   console.log(i);
@@ -720,7 +719,6 @@
 
 // ====================================
 
-
 // let prompt = require("prompt-sync")();
 // let computer = Math.floor((Math.random() * 100) + 1);
 
@@ -740,7 +738,6 @@
 //     console.log("Invalid input. Please enter a number between 1 and 100.");
 //   }
 // }while(user != computer);
-
 
 // ====================================
 
@@ -788,12 +785,11 @@
 //       console.log("Invalid choice");
 //       break;
 //     }
-//   } 
+//   }
 //  n = +prompt("Enter 10 to recontinue program: ");
 // }while(n == 10);
 
 // ====================================
-
 
 // const prompt = require("prompt-sync")();
 // let n;
@@ -939,7 +935,7 @@
 //     }
 //     i++;
 //   }
-  
+
 //   if(sum > nStr){
 //     console.log("It's an Abundant number");
 //   } else {
@@ -993,7 +989,6 @@
 
 // console.log(count);
 
-
 // ====================================
 
 // function primeFactors(nStr){
@@ -1017,46 +1012,196 @@
 
 // primeFactors(48);
 
-
 // ====================================
 //Strong Number
 
-let prompt = require('prompt-sync')();
-let num = parseInt(prompt("Enter a number: "));
+// let prompt = require('prompt-sync')();
+// let num = parseInt(prompt("Enter a number: "));
 
-let temp = num;
-let sum = 0;
+// let temp = num;
+// let sum = 0;
 
-while(num > 0){
-    let digit = num % 10;
-    let fact = 1;
-    for(let i = 1; i <= digit; i++){
-        fact *= i;
+// while(num > 0){
+//     let digit = num % 10;
+//     let fact = 1;
+//     for(let i = 1; i <= digit; i++){
+//         fact *= i;
+//     }
+//     sum += fact;
+//     num = Math.floor(num / 10);
+// }
+
+// if(sum === temp){
+//     console.log("It's a Strong number");
+// } else {
+//     console.log("It's not a Strong number");
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let num = +prompt("Enter a Number: ");
+
+// for(let i = 1; i <= num; i++){
+//     process.stdout.write("⭐");
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let n = +prompt("Enter a Number: ");
+
+// for (let i = 1; i <= n; i++) {
+//   for (let j = 1; j <= n; j++) {
+//     process.stdout.write("⭐");
+// }
+// console.log("");
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a Number: "));
+
+// for(let i = 1; i <= n; i++){
+//     for(let j = 1; j <= i; j++){
+//         process.stdout.write("⭐");
+//     }
+//     console.log("");
+// }
+
+// ====================================
+// INVERTED RIGHT ANGLE TRIANGLE
+
+// let prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a Number: "));
+
+// for (let i = 1; i <= n; i++) {
+//   for (let j = 1; j <= n - i + 1; j++) {
+//     process.stdout.write("⭐");
+//   }
+//   console.log("");
+// }
+
+// ====================================
+// INVERTED RIGHT ANGLE TRIANGLE
+
+// let prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a Number: "));
+
+// for (let i = n; i >= 1; i--){
+//     for(let j = 1; j <= i; j++){
+//         process.stdout.write("⭐");
+//     }
+//     console.log("");
+// }
+
+// ====================================
+// INVERTED RIGHT ANGLE TRIANGLE (ALTERNATE METHOD)
+
+// let prompt = require("prompt-sync")();
+// let n = +prompt("Enter a Number: ");
+
+// for (let i = 1; i <= n; i++) {
+//     for (let j = n; j >=i; j--) {
+//         process.stdout.write("⭐");
+//     }
+//     console.log("");
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a Number: "));
+
+// for(let i = 1; i <= n; i++){
+//     for(let j = 1; j <=n ; j++){
+//     process.stdout.write("⭐");
+
+//     }
+//     console.log("");
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a Number: "));
+
+// for(let i = 1; i <= n; i++){
+//     for(let j = 1; j<=i; j++){
+//         process.stdout.write("⭐");
+//     }
+//     console.log("");
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a Number: "));
+
+// for(let i = 1; i <= n; i++){
+//     for(let j = 1; j <=n-i+1; j++){
+//         process.stdout.write("⭐");
+//     }
+//     console.log("");
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a Number: "));
+
+// for(let i = 1; i <= n; i++){
+//     for(let j = n; j >= i; j--){
+//         process.stdout.write("⭐");
+//     }
+//     console.log("");
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a Number: "));
+
+// for(let i = n; i >= 1; i--){
+//     for(let j = 1; j <= i; j++){
+//         process.stdout.write("⭐");
+//     }
+//     console.log("");
+// }
+
+// ====================================
+
+// let prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a Number: "));
+
+// for (let i = 1; i <= n; i++) {
+//   // inverted
+//   for (let j = 1; j <= n - i; j++) {
+//     process.stdout.write("  ");
+//   }
+//   for (let j = 1; j <= i; j++) {
+//     process.stdout.write("⭐");
+//   }
+//   console.log("");
+// }
+
+// ====================================
+
+let prompt = require("prompt-sync")();
+let n = Number(prompt("Enter a Number: "));
+
+for(let i = n; i>=1; i--){
+    for(let j = 1; j<=n-i; j++){
+        process.stdout.write("  ");
     }
-    sum += fact;
-    num = Math.floor(num / 10);
-}
-
-if(sum === temp){
-    console.log("It's a Strong number");
-} else {
-    console.log("It's not a Strong number");
+    for(let j = 1; j<=i; j++){
+        process.stdout.write("⭐");
+    }
+    console.log("");
 }
 
 
-// ====================================
-// ====================================
-// ====================================
-// ====================================
-// ====================================
-// ====================================
-// ====================================
-// ====================================
-// ====================================
-// ====================================
-// ====================================
-// ====================================
-// ====================================
 // ====================================
 // ====================================
 // ====================================
