@@ -1188,23 +1188,60 @@
 
 // ====================================
 
-let prompt = require("prompt-sync")();
-let n = Number(prompt("Enter a Number: "));
+// let prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a Number: "));
 
-for(let i = n; i>=1; i--){
-    for(let j = 1; j<=n-i; j++){
-        process.stdout.write("  ");
-    }
-    for(let j = 1; j<=i; j++){
-        process.stdout.write("⭐");
-    }
-    console.log("");
-}
+// for(let i = n; i>=1; i--){
+//     for(let j = 1; j<=n-i; j++){
+//         process.stdout.write("  ");
+//     }
+//     for(let j = 1; j<=i; j++){
+//         process.stdout.write("⭐");
+//     }
+//     console.log("");
+// }
 
 
 // ====================================
+
+
+// let prompt = require("prompt-sync")()
+// let n = Number(prompt("Enter a Number: "));
+// let ans = 0;
+// let copy = n;
+
+
+// while(n>0){
+//     let dig = n % 10;
+//     let fact =  1;
+
+//     for(let i = 1; i <= dig; i++){
+//         fact *= i;
+//     }
+//     ans += fact;
+//     n = Math.floor(n / 10);
+// }
+
+// if(ans === copy){
+//     console.log("It's a Strong Number");
+// }else{
+//     console.log("It's not a Strong Number");
+// }
+
 // ====================================
+
+// let prompt = require("prompt-sync")();
+// let n = Number(prompt("Enter a Number: "));
+
+// for(let i = 1; i <= n; i++){
+//     process.stdout.write("⭐");
+// }
+
 // ====================================
+
+
+
+
 // ====================================
 // ====================================
 // ====================================
