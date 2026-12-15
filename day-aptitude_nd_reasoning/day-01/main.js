@@ -222,15 +222,62 @@
 //==========================================
 
 // the population increase 5% per annum. percent increase in population after 2 years is:
+// let rate = 0.05; // 5%
+// let years = 2;
+
+// let percentIncrease = (Math.pow(1 + rate, years) - 1) * 100;
+// console.log(percentIncrease); // Output: 10.25
 
 //==========================================
+
+// A manufacturer offers a 20% rebate on the marked price of a product. The retailer offers another 30% rebate on the reduced price. the two reduction are equal to single reduction of ::
+
 //==========================================
+
+// if A's salary is 25% heigher then B's. how much percent is B's salary less than A's?
+
+// const aSalary = 1.25; // A's salary is 25% higher than B's (B's salary = 1)
+// const bSalary = 1;
+
+// const percentLess = ((aSalary - bSalary) / aSalary) * 100;
+// console.log(percentLess); // Output: 20
+
 //==========================================
+
+// a shopkeeper has centail number of of eggs of which 5% are broken. he sells 93% of those and still has 266 eggs left. Find the total number of eggs he had initially.
+
+
+
+// if 3/5 of a number is 23 more than 50% of the same number, waht will be 80% of the number?
+
 //==========================================
+
+// two numbers are respectively 30% & 40% less then third number. what is the second number as percentage of the first. 
+
+
+// if 1 micron = 10000 angstroms, then 100 angstroms is what percent of 10 microns?
+
+
+// a flat cost 10lakh . 36000 is yearly maintainance expanse. what rent should be charged to get 6% return on investment?
+
+
 //==========================================
+// X get 25% more than Y. and Y get 20% more than Z. share of z out of the sum of 740?
+//200
 //==========================================
+
+// a person usually spent rs:48 to buy groundnuts for roasting and resale. on one occasion he could buy 1.5kg of groundnuts less for rs: 48 as the price has gone up by 25% . what was the earlier price of groundnut per kg?
+
+
+
 //==========================================
+//THE RATIO OF MALE AND FEMALE IN A CITY IS 7:8 AND THE PERCENTAGE OF CHILDREN AMONG MALES AND FEMALES IS 25% AND 20% RESPECTIVELY. IF THE NUMBER OF ADULT FEMALE IN THE CITY IS 156800. WHAT IS THE TOTAL POPULATION OF THE CITY?
+
+
+
 //==========================================
+
+// when income tax is 3 paise in a rupee the net income is 23700. what will it be when income tax is raised to 7 paise in a rupee?
 //==========================================
 //==========================================
 //==========================================
